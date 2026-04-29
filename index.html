@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Forms</title>
+</head>
+<body>
+    <h2>Registration Form</h2>
+
+    <form action="">
+        
+        <fieldset>
+            <legend>Bio Data</legend>
+            
+            <p>
+                <label>Name:</label><br>
+                <input type="text" name="name" required>
+            </p>
+
+            <p>
+                <label>Password:</label><br>
+                <input type="password" name="password" minlength="5" maxlength="10" required>
+            </p>
+
+            <p>
+                <label>DOB:</label><br>
+                <input type="date" name="dob" required>
+            </p>
+
+            <p>
+                <label>Profile Pic:</label><br>
+                <input type="file" name="profile_pic">
+            </p>
+
+            <p>
+                <label>Gender:</label><br>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+            </p>
+
+            <p>
+                <label>Nationality:</label><br>
+                <select name="nationality">
+                    <option value="pakistan">Pakistan</option>
+                    <option value="other">Other</option>
+                </select>
+            </p>
+
+            <p>
+                <label>City:</label><br>
+                <select name="city">
+                    <option value="karachi">Karachi</option>
+                    <option value="lahore">Lahore</option>
+                    <option value="islamabad">Islamabad</option>
+                </select>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Professional Experience</legend>
+
+            <p>
+                <label>Total Professional Experience:</label><br>
+                <input type="number" name="experience" min="5">
+            </p>
+
+            <p>
+                <label>Qualification:</label><br>
+                <select name="qualification">
+                    <option value="matric">Matric</option>
+                    <option value="inter">Intermediate</option>
+                    <option value="grad">Graduate</option>
+                </select>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Other Details</legend>
+
+            <p>
+                <label>Favourite Subjects:</label><br>
+                <select name="subjects" multiple>
+                    <option value="math">Math</option>
+                    <option value="phy">Physics</option>
+                    <option value="comp">Computer Science</option>
+                    <option value="eng">English</option>
+                </select>
+            </p>
+        </fieldset>
+
+        <br>
+        <input type="submit" value="Submit Form">
+
+    </form>
+</body>
+</html>
